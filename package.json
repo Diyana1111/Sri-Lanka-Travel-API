@@ -1,0 +1,15 @@
+{
+  "name": "sri-lanka-travel-api",
+  "version": "1.0.0",
+  "description": "A REST API for discovering Sri Lankan travel destinations built with Node.js",
+  "license": "ISC",
+  "author": "Diyana Jayasekara",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "uuid": "^14.0.0"
+  }
+}
